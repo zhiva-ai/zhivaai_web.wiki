@@ -23,7 +23,7 @@ To edit Team Members just add another object into `team.*` list. Object structur
 
 ```javascript
 {
-      name: 'First and second name',
+      name: 'First and last name',
       title: 'Any title',
       image: '/team/your_profile_picture.jpg',
       email: '',
